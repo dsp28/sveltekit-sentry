@@ -13,7 +13,7 @@ const config = {
 			return isExternalLibrary ? undefined : true;
 		}
 	},
-	kit: { adapter: adapter() }
+	kit: { adapter: adapter(), experimental: { instrumentation: { server: true } } }
 };
 
 export default config;
